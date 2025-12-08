@@ -1,0 +1,77 @@
+
+body {
+  margin: 0;
+  background-color: #000000;
+  font-family: Arial, sans-serif;
+
+}
+
+
+.carrusel-container {
+    width: 420px; /* tamaño del carrusel */
+    position: relative;
+}
+
+.carrusel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.carrusel img {
+    width: 100%;
+    display: block;
+}
+
+button.prev,
+button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+button.prev {
+    left: 10px;
+}
+
+button.next {
+    right: 10px;
+}
+
+button.prev:hover,
+button.next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+
+/* Centro el contenido de la página sin afectar el header */
+.page {
+  min-height: calc(100vh - 60px); /* ajusta 60px al alto real del header */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0; /* separa del header */
+}
+
+.carrusel-container {
+  width: 420px;
+  position: relative;
+  margin: 0 auto; /* por si no usas .page */
+}
